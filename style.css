@@ -1,0 +1,45 @@
+:root{color-scheme:light;--paper:#f7f4ed;--card:#fffdf8;--ink:#282820;--muted:#665e52;--line:#ded7c9;--accent:#76372c;--green:#344e40;--serif:"Yu Mincho","Hiragino Mincho ProN","Noto Serif CJK JP",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.85 system-ui,sans-serif;padding-bottom:calc(78px + env(safe-area-inset-bottom))}
+a{color:var(--accent);text-underline-offset:.24em}
+.masthead{padding:13px max(22px,calc((100% - 880px)/2));border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;background:var(--card);white-space:nowrap}
+.masthead a{color:var(--ink);text-decoration:none;font-family:var(--serif);letter-spacing:.1em;font-weight:bold}
+.masthead a span{color:var(--accent);margin-right:.3em}
+.collection,.muted{color:var(--muted);font-size:.85rem}
+main{max-width:880px;margin:auto;padding:36px 22px 48px}
+h1,h2{font-family:var(--serif);line-height:1.45;margin:0 0 16px}
+h1{font-size:clamp(1.9rem,5vw,3rem);letter-spacing:.08em}
+h2{font-size:1.22rem}
+p{margin:0 0 14px}
+.date,.number{color:var(--accent);font-size:.88rem;letter-spacing:.09em}
+.card,.row,.panel{border:1px solid var(--line);border-radius:5px;background:var(--card)}
+.card{overflow:hidden}
+.poem-head{text-align:center;padding:22px 14px 18px;background:#f1ebe0;border-bottom:1px solid var(--line)}
+.poem{display:flex;justify-content:center;gap:clamp(6px,3vw,24px);direction:rtl;margin:10px auto 16px;color:#302a20;font-family:var(--serif);font-size:clamp(1.3rem,4.7vw,2.35rem);line-height:1.45;letter-spacing:.14em}
+.poem span{direction:ltr;writing-mode:vertical-rl;text-orientation:upright;min-height:9em;text-align:start}
+.author{margin:0;font-family:var(--serif);font-size:1.12rem}
+.reading{font-size:.87rem;color:var(--muted);margin:.65em 0 0}
+.notes{padding:clamp(18px,4vw,34px)}
+.notes section+section{margin-top:20px;padding-top:20px;border-top:1px solid var(--line)}
+.notes h2{margin-bottom:5px;color:var(--green)}
+.notes p:last-child,.panel p:last-child{margin-bottom:0}
+.tags{color:var(--muted);font-size:.85rem;margin-top:12px}
+.panel{padding:18px;margin:16px 0}
+progress{width:100%;accent-color:var(--green);height:.85rem}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}
+button,.button{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:8px 14px;border:1px solid var(--accent);border-radius:4px;background:var(--card);color:var(--accent);font:inherit;cursor:pointer;text-decoration:none}
+button:disabled{cursor:default;opacity:.55}
+.primary{background:var(--accent);color:white}
+.answers button{flex:1;min-width:0;padding-inline:4px;font-size:clamp(.82rem,3.6vw,1rem)}
+.row{display:grid;grid-template-columns:3em 1fr;gap:5px 12px;padding:12px 14px;margin-bottom:7px;color:var(--ink);text-decoration:none}
+.row .meta{grid-column:2;color:var(--muted);font-size:.82rem}
+.row .verse{font-family:var(--serif);font-size:1.05rem}
+.result{font-weight:bold;color:var(--green)}
+.result.wrong{color:var(--accent)}
+nav{position:fixed;inset:auto 0 0;display:flex;justify-content:center;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav a{flex:1;max-width:150px;min-height:62px;display:grid;justify-items:center;align-content:center;text-decoration:none;color:var(--muted);font-size:clamp(.68rem,2.7vw,.86rem);line-height:1.6;border-top:3px solid transparent}
+nav a span{font-size:1.05rem;line-height:1}
+nav a[aria-current]{border-color:var(--accent);color:var(--accent);background:#f6ede7;font-weight:700}
+a:focus-visible,button:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+#storage-notice{position:fixed;bottom:72px;left:12px;right:12px;padding:8px 14px;background:var(--card);border:1px solid var(--accent);color:var(--accent);z-index:1}
+@media(max-width:420px){.collection{display:none}main{padding:24px 14px 36px}}
